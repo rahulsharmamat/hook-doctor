@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Hook Doctor for LinkedIn",
+  "version": "1.0.0",
+  "description": "Scores the first lines of your LinkedIn post, the part people see before \"see more\", while you write.",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_popup": "popup/popup.html", "default_title": "Hook Doctor" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["src/scorer.js", "src/render.js", "src/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

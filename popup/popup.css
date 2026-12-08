@@ -1,0 +1,5 @@
+body{width:380px;margin:0;padding:14px;font:13px system-ui,sans-serif;color:#1f2328}
+h1{font-size:16px;margin:0 0 4px}
+.sub{margin:0 0 10px;color:#57606a}
+textarea{width:100%;box-sizing:border-box;font:13px/1.4 system-ui,sans-serif;padding:8px;border:1px solid #d0d7de;border-radius:6px;resize:vertical}
+#report{margin-top:12px}

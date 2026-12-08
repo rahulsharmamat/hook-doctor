@@ -1,0 +1,242 @@
+[
+  {
+    "post": "We cut our cost per lead by 41% in 6 weeks.\n\nBut not by spending more. Here is what you can copy:\n\n1. Kill the lookalikes.",
+    "hook": "We cut our cost per lead by 41% in 6 weeks.\n\nBut not by spending more. Here is what you can copy:",
+    "score": 100,
+    "grade": "strong",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 15,
+      "tension": 15,
+      "reader focus": 10,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 0
+  },
+  {
+    "post": "I'm thrilled to announce that our team has been working on a game-changer product that will revolutionize the industry and I couldn't be prouder of everyone #startup #ai",
+    "hook": "I'm thrilled to announce that our team has been working on a game-changer product that will revolutionize the industry and I couldn't be prouder of everyone #startup #ai",
+    "score": 15,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 10,
+      "short first line": 0,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 3,
+      "no weak opener": 0,
+      "clean": 2
+    },
+    "fixes": 8
+  },
+  {
+    "post": "Hey everyone! Quick update on my journey.",
+    "hook": "Hey everyone! Quick update on my journey.",
+    "score": 51,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 6,
+      "no weak opener": 0,
+      "clean": 10
+    },
+    "fixes": 3
+  },
+  {
+    "post": "What would you cut first if your budget halved tomorrow?",
+    "hook": "What would you cut first if your budget halved tomorrow?",
+    "score": 85,
+    "grade": "strong",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 15,
+      "reader focus": 10,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 1
+  },
+  {
+    "post": "Comment YES if you want the template https://example.com",
+    "hook": "Comment YES if you want the template https://example.com",
+    "score": 62,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 10,
+      "no weak opener": 15,
+      "clean": 2
+    },
+    "fixes": 4
+  },
+  {
+    "post": "I quit my job and my team cried",
+    "hook": "I quit my job and my team cried",
+    "score": 78,
+    "grade": "ok",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 15,
+      "reader focus": 3,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 2
+  },
+  {
+    "post": "Your pipeline is lying to you",
+    "hook": "Your pipeline is lying to you",
+    "score": 70,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 10,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 2
+  },
+  {
+    "post": "We raised ₹2 crore. Nobody tells you what comes next.",
+    "hook": "We raised ₹2 crore. Nobody tells you what comes next.",
+    "score": 100,
+    "grade": "strong",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 15,
+      "tension": 15,
+      "reader focus": 10,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 0
+  },
+  {
+    "post": "The button is blue",
+    "hook": "The button is blue",
+    "score": 66,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 6,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 2
+  },
+  {
+    "post": "In today's fast-paced digital world, marketers must leverage AI to unlock seamless growth across every channel and every touchpoint in the funnel today 🚀🚀🚀",
+    "hook": "In today's fast-paced digital world, marketers must leverage AI to unlock seamless growth across every channel and every touchpoint in the funnel today 🚀🚀🚀",
+    "score": 18,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 10,
+      "short first line": 0,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 6,
+      "no weak opener": 0,
+      "clean": 2
+    },
+    "fixes": 7
+  },
+  {
+    "post": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word ",
+    "hook": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+    "score": 31,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 0,
+      "short first line": 0,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 6,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 4
+  },
+  {
+    "post": "\n\n   Three lines.\nSecond line here.\nThird line here.\nFourth line never shows.",
+    "hook": "Three lines.\nSecond line here.\nThird line here.",
+    "score": 66,
+    "grade": "weak",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 0,
+      "reader focus": 6,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 2
+  },
+  {
+    "post": "Agree?",
+    "hook": "Agree?",
+    "score": 66,
+    "grade": "ok",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 0,
+      "tension": 15,
+      "reader focus": 6,
+      "no weak opener": 0,
+      "clean": 10
+    },
+    "fixes": 2
+  },
+  {
+    "post": "I'm thrilled to announce our new product launch\n\nIt took us 14 months and three failed betas.",
+    "hook": "I'm thrilled to announce our new product launch\n\nIt took us 14 months and three failed betas.",
+    "score": 81,
+    "grade": "ok",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 15,
+      "tension": 15,
+      "reader focus": 6,
+      "no weak opener": 0,
+      "clean": 10
+    },
+    "fixes": 1
+  },
+  {
+    "post": "Most founders hire a CMO 18 months too early.\nHere's the mistake I made, and what I'd do instead.",
+    "hook": "Most founders hire a CMO 18 months too early.\nHere's the mistake I made, and what I'd do instead.",
+    "score": 93,
+    "grade": "strong",
+    "points": {
+      "fits the fold": 20,
+      "short first line": 15,
+      "specific": 15,
+      "tension": 15,
+      "reader focus": 3,
+      "no weak opener": 15,
+      "clean": 10
+    },
+    "fixes": 1
+  }
+]

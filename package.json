@@ -1,0 +1,12 @@
+{
+  "name": "hook-doctor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that scores the opening lines of a LinkedIn post while you write it.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/scorer.test.js test/parity.test.js",
+    "e2e": "node test/e2e.js"
+  },
+  "engines": { "node": ">=18" }
+}
